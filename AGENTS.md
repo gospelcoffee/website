@@ -4,6 +4,8 @@ Spec version: 0.8.10
 
 This file is the source of truth for how the Valo Coffee website should look, sound, and behave. Read it before making changes.
 
+For the planned AWS migration and online shop, see the [ValoCoffee.com Hosting and Bean Shop Plan](.github/docs/valo-coffee-hosting-and-bean-shop-plan.md).
+
 > **v0.7 change:** The site is now a **single-page experience**. The homepage (`/`) contains everything — hero, locations, menu, and philosophy. `locations.html`, `menu.html`, and `philosophy.html` are no longer standalone pages; they are redirect stubs that send visitors to the matching homepage section. The full menu opens in an in-page modal, not a separate page.
 
 > **v0.8 change:** The sit-down location is renamed **Valo Lab** (was "Valo Sit-Down"; the `#resort` element/anchor IDs and `data-location="resort"` are kept for compatibility). Location cards no longer show a street address. Open/closed status is now a **two-line** block (`Open now` / `Closes at 2 PM`, or `Closed` / `Opens at 7 AM`), and Curbside's uniform week collapses to `Open daily` / `7 AM to 2 PM`. The full-menu modal is a single **stacked** column (Coffee → Bean Menu → Optional → Not coffee → Tasting → Coffee beans). Menu fixes: the $5 black drink is **black coffee**, **cortado is $5**, and the "traditional or extra milk" sub-lines are removed. A **bottom smart CTA** opens a new **Visit modal** (`#visit-modal`, reuses the menu-modal chrome) listing both locations. The **Our Approach / philosophy rebuild (revision items 20 – 27) is intentionally deferred** to a later pass — that section is unchanged except the Valo Lab name in its answer text and FAQ JSON-LD.
