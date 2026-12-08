@@ -382,16 +382,16 @@ not coffee
    hibiscus grapefruit          7
 
 Tasting experience (Valo Lab only)
-   coffee tasting experience       19
-   not coffee tasting experience   19
+   coffee tasting experience       24
+   not coffee tasting experience   24
 
 Coffee beans (half pound bag)
-   all ten drink beans                           22
+   all ten drink beans                           24
 ```
 
 Drink order is fixed: latte, cappuccino, flat white, cortado, black coffee, espresso. The $5 black drink is **black coffee** (not "coffee"). **Cortado is a flat $5** (no range). There are **no "traditional or extra milk" sub-lines** anywhere — milk is decided at the counter/curbside.
 
-Bean ordering is fixed — do not re-rank. No defaults. No "recommended." Jamaica is retired. Peach (colombia) is restored by owner request. The fixed drink-bean order is dark & smoky, peanut butter, peach, strawberry, apple spice, tropical, lemon drop, light & fruity, cherry, decaf (ten beans, decaf always last). The bag list follows the same order, for ten bags at 22 each. Cherry (guatemala) and light & fruity (ethiopia) are available for drinks and bags.
+Bean ordering is fixed — do not re-rank. No defaults. No "recommended." Jamaica is retired. Peach (colombia) is restored by owner request. The fixed drink-bean order is dark & smoky, peanut butter, peach, strawberry, apple spice, tropical, lemon drop, light & fruity, cherry, decaf (ten beans, decaf always last). The bag list follows the same order, for ten bags at 24 each. Cherry (guatemala) and light & fruity (ethiopia) are available for drinks and bags.
 
 Weight conventions:
 - Drinks (latte, cappuccino, flat white, cortado, black coffee, espresso): all bold. No "traditional or extra milk" sub-lines.
@@ -423,7 +423,7 @@ Bag-only beans may carry `origin` on `beansForSale.items` for sourcing and JSON-
 - Section labels (Coffee, Not coffee, Tasting experience, Coffee beans) use a quiet uppercase small-caps style at normal (400) weight.
 - The digital menu intentionally does not display temp or milk as separate steps — decided at the counter/curbside.
 - Voice rule for category labels: plain noun phrases ("Bean Menu", "Optional"), never imperatives.
-- **Tasting experience** opens with the availability note at the top: "Tasting experiences are available at Valo Lab only." Then coffee tasting experience (19) and not coffee tasting experience (19), each with a one-line description using identical sentence structure. The two descriptions are: "Four coffees of your choice, served as a tasting flight, then any full-size drink from the menu." and "Four not coffee lattes of your choice, served as a sample flight, then any full-size drink from the menu." These must stay identical across `data/menu.json`, the JSON-LD MenuItems, the static no-JS fallback and `COPY_DECK.md`. Frame as a feature, not a disclaimer; never use "inside the Prescott Resort only" as the primary wording.
+- **Tasting experience** opens with the availability note at the top: "Tasting experiences are available at Valo Lab only." Then coffee tasting experience (24) and not coffee tasting experience (24), each with a one-line description using identical sentence structure. The two descriptions are: "Four coffees of your choice, served as a tasting flight, then any full-size drink from the menu." and "Four not coffee lattes of your choice, served as a sample flight, then any full-size drink from the menu." These must stay identical across `data/menu.json`, the JSON-LD MenuItems, the static no-JS fallback and `COPY_DECK.md`. Frame as a feature, not a disclaimer; never use "inside the Prescott Resort only" as the primary wording.
 - **Coffee beans** footnote: "Available at both locations. For custom grinding and vacuum sealing, visit Valo Lab." Never write "Curbside does not grind beans" — frame the positive.
 
 ---

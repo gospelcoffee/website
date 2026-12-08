@@ -303,9 +303,9 @@ Menu + Optional) → Not coffee → Tasting experience → Coffee beans.
 - Section label: Tasting experience.
 - Availability note at the top (italic, quiet): Tasting experiences are available at Valo
   Lab only.
-- Item 1 — coffee tasting experience · 19 · Four coffees of your choice, served as a
+- Item 1 — coffee tasting experience · 24 · Four coffees of your choice, served as a
   tasting flight, then any full-size drink from the menu.
-- Item 2 — not coffee tasting experience · 19 · Four not coffee lattes of your choice, served
+- Item 2 — not coffee tasting experience · 24 · Four not coffee lattes of your choice, served
   as a sample flight, then any full-size drink from the menu.
 - Verbiage rule: the two descriptions use identical sentence structure; only the
   option-specific words differ.
@@ -315,7 +315,7 @@ Menu + Optional) → Not coffee → Tasting experience → Coffee beans.
 ### Coffee beans
 - Section label: Coffee beans.
 - Unit label: half pound bag (italic, lowercase).
-- Items: ten half-pound bags at 22 each (dark & smoky,
+- Items: ten half-pound bags at 24 each (dark & smoky,
   peanut butter, peach, strawberry, apple spice, tropical, lemon drop, light & fruity, cherry, decaf). Names regular,
   prices bold. Cherry (Guatemala) is also available on the drink Bean Menu and homepage Beans preview.
   Light & fruity (Ethiopia) is also available on the drink Bean Menu and homepage Beans preview.

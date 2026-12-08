@@ -46,24 +46,24 @@
     "label": "Tasting experience",
     "availability": "Tasting experiences are available at Valo Lab only.",
     "items": [
-      { "name": "coffee tasting experience", "price": "19", "desc": "Four coffees of your choice, served as a tasting flight, then any full-size drink from the menu." },
-      { "name": "not coffee tasting experience", "price": "19", "desc": "Four not coffee lattes of your choice, served as a sample flight, then any full-size drink from the menu." }
+      { "name": "coffee tasting experience", "price": "24", "desc": "Four coffees of your choice, served as a tasting flight, then any full-size drink from the menu." },
+      { "name": "not coffee tasting experience", "price": "24", "desc": "Four not coffee lattes of your choice, served as a sample flight, then any full-size drink from the menu." }
     ]
   },
   "beansForSale": {
     "label": "Coffee beans",
     "sublabel": "half pound bag",
     "items": [
-      { "name": "dark & smoky", "price": "22" },
-      { "name": "peanut butter", "price": "22" },
-      { "name": "peach", "price": "22" },
-      { "name": "strawberry", "price": "22" },
-      { "name": "apple spice", "price": "22" },
-      { "name": "tropical", "price": "22" },
-      { "name": "lemon drop", "price": "22" },
-      { "name": "light & fruity", "origin": "ethiopia", "price": "22" },
-      { "name": "cherry", "origin": "guatemala", "price": "22" },
-      { "name": "decaf", "price": "22" }
+      { "name": "dark & smoky", "price": "24" },
+      { "name": "peanut butter", "price": "24" },
+      { "name": "peach", "price": "24" },
+      { "name": "strawberry", "price": "24" },
+      { "name": "apple spice", "price": "24" },
+      { "name": "tropical", "price": "24" },
+      { "name": "lemon drop", "price": "24" },
+      { "name": "light & fruity", "origin": "ethiopia", "price": "24" },
+      { "name": "cherry", "origin": "guatemala", "price": "24" },
+      { "name": "decaf", "price": "24" }
     ],
     "note": "Available at both locations. For custom grinding and vacuum sealing, visit Valo Lab."
   }
