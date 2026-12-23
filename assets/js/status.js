@@ -160,30 +160,44 @@
     });
   }
 
+  function specialHoursNotice(location, now) {
+    const { date } = nowInTz(location.timezone, now);
+    const today = new Date(date).toISOString().slice(0, 10);
+    const specials = location.specialHours ?? {};
+    const key = specials[today] ? today : Object.keys(specials).sort().find((day) => {
+      const { notice } = specials[day];
+      return day > today && notice && notice.from <= today;
+    });
+    if (!key) return null;
+
+    const { label, open, close, notice } = specials[key];
+    const range = open && close ? `${formatTime(open)} – ${formatTime(close)}` : "Closed";
+    const line = notice?.text ?? `${label}: ${range}`;
+    if (key === today) return { line, isToday: true };
+
+    const dateLabel = new Intl.DateTimeFormat("en-US", {
+      timeZone: "UTC",
+      weekday: "long",
+      month: "short",
+      day: "numeric",
+    }).format(new Date(key));
+    return { line: `${line} on ${dateLabel}`, isToday: false };
+  }
+
   /* Hours list lines. When every day shares the same open hours, collapse to a
    * calm two-line summary ("Open daily" / "7 AM to 2 PM"); otherwise the
    * grouped weekly schedule with the en-dash range format.
    */
-  function specialHoursLine(location, now) {
-    const { date } = nowInTz(location.timezone, now);
-    const hours = specialHoursForDate(location, new Date(date));
-    if (!hours) return null;
-    const range = hours.open && hours.close
-      ? `${formatTime(hours.open)} – ${formatTime(hours.close)}`
-      : "Closed";
-    return `${hours.label}: ${range}`;
-  }
-
   function buildHoursLines(location, now = new Date()) {
-    const special = specialHoursLine(location, now);
-    if (special) return [special];
+    const notice = specialHoursNotice(location, now);
+    if (notice?.isToday) return [notice.line];
     const first = location.hours[0];
     const uniform = first && first.open && first.close &&
       location.hours.every((d) => d.open === first.open && d.close === first.close);
-    if (uniform) {
-      return ["Open daily", `${formatTime(first.open)} to ${formatTime(first.close)}`];
-    }
-    return buildHoursGroups(location);
+    const weekly = uniform
+      ? ["Open daily", `${formatTime(first.open)} to ${formatTime(first.close)}`]
+      : buildHoursGroups(location);
+    return notice ? [notice.line, ...weekly] : weekly;
   }
 
   function renderLines(el, lines) {
@@ -233,7 +247,7 @@
     });
     const hero = document.querySelector("[data-hero-hours]");
     if (hero) {
-      const [first, ...others] = data.locations.map((location) => specialHoursLine(location, now));
+      const [first, ...others] = data.locations.map((location) => specialHoursNotice(location, now)?.line);
       hero.textContent = first && others.every((line) => line === first) ? first : "Open daily";
     }
     document.dispatchEvent(new CustomEvent("valo:status-refresh", { detail: now }));

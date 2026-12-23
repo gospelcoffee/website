@@ -14,7 +14,13 @@
       "positioning": "Specialty coffee at drive-thru speeds.",
       "blurb": "Drive up, stay in your car, and we bring your coffee to you. Specialty coffee at drive-thru speeds.",
       "specialHours": {
-        "2026-11-26": { "label": "Thanksgiving hours", "open": "07:00", "close": "10:00" }
+        "2026-11-26": { "label": "Thanksgiving hours", "open": "07:00", "close": "10:00" },
+        "2026-12-25": {
+          "label": "Christmas Day",
+          "open": null,
+          "close": null,
+          "notice": { "from": "2026-12-23", "text": "Closed for Christmas" }
+        }
       },
       "hours": [
         { "day": "Monday", "open": "07:00", "close": "14:00" },
@@ -40,7 +46,13 @@
       "positioning": "The full tasting experience lives here.",
       "blurb": "Sit down, take in the view. Valo Lab is where we serve the full tasting experience and help customers discover the coffee they want.",
       "specialHours": {
-        "2026-11-26": { "label": "Thanksgiving hours", "open": "07:00", "close": "10:00" }
+        "2026-11-26": { "label": "Thanksgiving hours", "open": "07:00", "close": "10:00" },
+        "2026-12-25": {
+          "label": "Christmas Day",
+          "open": null,
+          "close": null,
+          "notice": { "from": "2026-12-23", "text": "Closed for Christmas" }
+        }
       },
       "hours": [
         { "day": "Monday", "open": null, "close": null },

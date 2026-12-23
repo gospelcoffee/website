@@ -282,7 +282,7 @@ Hours-list format (rendered immediately under the status block by `status.js` fr
 The dashes-in-copy rule (no dashes in prose) does not apply inside the hours/day-range format — these are time and number ranges where the en-dash is required.
 
 ### Static JSON
-Hours live in `data/locations.json`. A location's optional `specialHours` entry for a local date (YYYY-MM-DD) overrides its weekly hours that day. The status and hours list update at the next minute without a reload. When both locations share the same special hours, the hero displays them as well. Each location card ships static regular hours for the fallback. Mirror dated exceptions in the location's JSON-LD `specialOpeningHoursSpecification`.
+Hours live in `data/locations.json`. A location's optional `specialHours` entry for a local date (YYYY-MM-DD) overrides its weekly hours that day. An optional `notice` supplies display text and a local `from` date. Ahead of the exception, the dated notice appears above regular hours. The status and hours list update at the next minute without a reload. When both locations share the same notice or special hours, the hero displays them as well. Each location card ships static regular hours for the fallback. Mirror dated exceptions in the location's JSON-LD `specialOpeningHoursSpecification`.
 
 ### Future
 A GitHub Action may later sync `data/locations.json` from Google Maps hours. **Never expose Google API keys in browser JS** — keys live in GitHub repository secrets, the Action writes the static JSON, the public site only reads it.
@@ -347,6 +347,8 @@ There are no BreadcrumbList entities — there is no page hierarchy to describe 
 **Valo Lab** (inside the Prescott Resort lobby) — 1500 AZ-69, Prescott, AZ. Sit down, view of Prescott, the full tasting experience lives here. Hours: **Mon – Tue closed, Wed – Fri 7 AM – 10 AM, Sat – Sun 7 AM – 2 PM**. Never call this location "Valo" alone, "Valo Resort", or "Valo Sit-Down" (retired name). See the location naming rule in section 3.
 
 **Thanksgiving, Nov 26, 2026:** both locations are open 7 AM – 10 AM.
+
+Both locations are closed on **Christmas Day, Dec 25, 2026**. They follow their regular weekly schedules on the surrounding days.
 
 Timezone: `America/Phoenix`. Hours are authoritative in `data/locations.json`; this section must be kept in sync with that file.
 
