@@ -56,13 +56,13 @@
     "items": [
       { "name": "dark & smoky", "price": "24" },
       { "name": "peanut butter", "price": "24" },
-      { "name": "peach", "price": "24" },
       { "name": "strawberry", "price": "24" },
       { "name": "apple spice", "price": "24" },
       { "name": "tropical", "price": "24" },
       { "name": "lemon drop", "price": "24" },
       { "name": "light & fruity", "origin": "ethiopia", "price": "24" },
       { "name": "cherry", "origin": "guatemala", "price": "24" },
+      { "name": "grape blossom", "origin": "colombia", "price": "48" },
       { "name": "decaf", "price": "24" }
     ],
     "note": "Available at both locations. For custom grinding and vacuum sealing, visit Valo Lab."

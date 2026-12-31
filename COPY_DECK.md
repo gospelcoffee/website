@@ -315,10 +315,10 @@ Menu + Optional) → Not coffee → Tasting experience → Coffee beans.
 ### Coffee beans
 - Section label: Coffee beans.
 - Unit label: half pound bag (italic, lowercase).
-- Items: ten half-pound bags at 24 each (dark & smoky,
-  peanut butter, peach, strawberry, apple spice, tropical, lemon drop, light & fruity, cherry, decaf). Names regular,
-  prices bold. Cherry (Guatemala) is also available on the drink Bean Menu and homepage Beans preview.
-  Light & fruity (Ethiopia) is also available on the drink Bean Menu and homepage Beans preview.
+- The ten bags appear in this order (dark & smoky, peanut butter, strawberry, apple spice,
+  tropical, lemon drop, light & fruity, cherry, grape blossom, decaf). Names regular, prices bold.
+- Grape blossom (Colombia) is available only in bags at 48. The other nine bags are 24 each.
+  Peach (Colombia) stays on the drink Bean Menu and homepage Beans preview only.
 - Footnote (italic, quiet): Available at both locations. For custom grinding and vacuum
   sealing, visit Valo Lab.
 

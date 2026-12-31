@@ -1,6 +1,6 @@
 # Valo Coffee Website — Context, Rules, and Guidelines
 
-Spec version: 0.8.10
+Spec version: 0.8.11
 
 This file is the source of truth for how the Valo Coffee website should look, sound, and behave. Read it before making changes.
 
@@ -30,6 +30,8 @@ For the planned AWS migration and online shop, see the [ValoCoffee.com Hosting a
 > **v0.8.9 change (2026-10-27):** The owner enabled **cherry (guatemala)** for drinks as well as the existing **22 per half-pound bag**. Add cherry immediately before decaf in `beans`, the Bean Menu JSON-LD, the homepage Beans preview and the static drink Bean Menu. There are now **nine drink beans** and still **ten bags**. Light & fruity remains bag-only. Earlier cherry bag-only notes are historical.
 
 > **v0.8.10 change (2026-11-02):** The owner enabled **light & fruity (ethiopia)** for drinks as well as the existing **22 per half-pound bag**. Add it immediately before cherry in `beans`, the Bean Menu JSON-LD, the homepage Beans preview and the static drink Bean Menu. There are now **ten drink beans** and **ten bags**, with matching rosters and decaf last. Only origin is confirmed; no additional producer metadata is asserted. Earlier bag-only notes are historical.
+
+> **v0.8.11 (2026-12-31)** Peach (colombia) is currently for drinks only. Grape blossom (colombia) is available only in $48 half-pound bags. Keep `beansForSale`, the Coffee beans JSON-LD and the static bag list in sync. The drink Bean Menu and homepage preview are unchanged.
 
 ---
 
@@ -388,12 +390,13 @@ Tasting experience (Valo Lab only)
    not coffee tasting experience   24
 
 Coffee beans (half pound bag)
-   all ten drink beans                           24
+   nine shared beans                             24
+   grape blossom                                 48
 ```
 
 Drink order is fixed: latte, cappuccino, flat white, cortado, black coffee, espresso. The $5 black drink is **black coffee** (not "coffee"). **Cortado is a flat $5** (no range). There are **no "traditional or extra milk" sub-lines** anywhere — milk is decided at the counter/curbside.
 
-Bean ordering is fixed — do not re-rank. No defaults. No "recommended." Jamaica is retired. Peach (colombia) is restored by owner request. The fixed drink-bean order is dark & smoky, peanut butter, peach, strawberry, apple spice, tropical, lemon drop, light & fruity, cherry, decaf (ten beans, decaf always last). The bag list follows the same order, for ten bags at 24 each. Cherry (guatemala) and light & fruity (ethiopia) are available for drinks and bags.
+Bean ordering is fixed — do not re-rank. No defaults. No "recommended." Jamaica is retired. The fixed drink-bean order is dark & smoky, peanut butter, peach, strawberry, apple spice, tropical, lemon drop, light & fruity, cherry, decaf (ten beans, decaf always last). The bag list skips peach and adds grape blossom (colombia) between cherry and decaf. Grape blossom is 48 per half-pound bag. Each of the other nine bags is 24.
 
 Weight conventions:
 - Drinks (latte, cappuccino, flat white, cortado, black coffee, espresso): all bold. No "traditional or extra milk" sub-lines.
